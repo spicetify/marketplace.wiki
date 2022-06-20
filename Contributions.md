@@ -29,7 +29,7 @@ Though only a few checks available, workflow checks allows us to keep the source
 
 There are 2 checks that are required to pass before a PR is merged:
 - `build` check: This workflow check helps us determine if your changes are able to compile at all. It runs by executing `yarn build:local` as attempt to compile the code beforehand.
-- `lint` check: Though not related to the build & execution process, this check helps us keep Marketplace source code organized, readable, easily understood and maintained.
+- `lint` check: Though not related to the build & execution process, this check helps us keep Marketplace source code organized, readable, easily understood and maintained using a fixed set of rules customized for this repository.
 
 ![image](https://user-images.githubusercontent.com/77577746/174522570-d280d7a5-16e8-4d89-8a44-1a31c5058f69.png)
 
