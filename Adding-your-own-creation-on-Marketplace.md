@@ -1,4 +1,4 @@
-In order for your creation to be visible in Marketplace (with the exception of Snippets), you'll need to make a public GitHub repository that meets these requirements:
+In order for your creation to be visible in Marketplace (with the exception of [Snippets](https://github.com/spicetify/spicetify-marketplace/wiki/Getting-your-extension-theme-on-Marketplace/_edit#snippets)), you'll need to make a public GitHub repository that meets these requirements:
 * Contains its respective **GitHub topic tag** listed below:
 
 | **Type** | **Tag**                                                                               |
