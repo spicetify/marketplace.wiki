@@ -25,7 +25,7 @@ But there are some caveats that comes with it that we will require you to fulfil
 Head to [Development](https://github.com/spicetify/spicetify-marketplace/wiki/Development) to get started!
 
 ### Workflow check
-Though only a few checks available, workflow checks allows us to keep the source code of Marketplace readable & easily maintained, and of course, be able to run at all.
+Though only a few checks available, workflow checks allows us to see if there are any breaking changes to Marketplace, at the same time keep the source code readable & easily maintained.
 
 There are 2 checks that are required to pass before a PR is merged:
 - `build` check: This workflow check helps us determine if your changes are able to compile at all. It runs by executing `yarn build:local` as attempt to compile the code beforehand.
