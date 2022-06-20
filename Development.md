@@ -1,6 +1,6 @@
-## Notes
+## Build
 - This project uses [yarn](https://yarnpkg.com)
-- Run `yarn` to install the packages etc.
+- Run `yarn` to install dependencies before developing
 - The app entry point is located in `/src/app.tsx`
 - The SCSS stylesheets are all imported in `app.tsx`
 - Build the app once with `yarn build`. This needs to be done before the `watch` command works.
