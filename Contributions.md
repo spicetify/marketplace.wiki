@@ -20,7 +20,7 @@ We will try our best to look into each & every one of them in our allowed timesp
 ## Pull requests
 Of course, we are not able to work on Marketplace full-time or have the most effective methods from time to time, so if you are confident and are able to claim the task, feel free to make your own Pull Request!  
 
-But there are some caveats that comes with it that we will require you to fulfill before your contribution is published in the lastest Marketplace build. Just minor ones, don't worry!
+But there are some caveats that comes with it that we will require you to fulfill before your contribution is published in the latest Marketplace build. Just minor ones, don't worry!
 
 Head to [Development](https://github.com/spicetify/spicetify-marketplace/wiki/Development) to get started!
 
