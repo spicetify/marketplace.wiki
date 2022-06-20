@@ -76,6 +76,31 @@ e.g.
 }
 ```
 
+### Custom App
+* `name`: Your custom app name
+* `description`: Description for your custom app
+* `preview`: A path to your preview image. Must be relative to your project root.
+* `readme`: The filename for your extension's README file. Must be relative to your project root.
+* `branch`: Optional branch to specify. Will use default branch if none.
+* `authors`: Optional array of authors with names and urls. Will use repo owner if none.
+* `tags`: Optional array of tags to show along with the card.
+
+e.g.
+```json
+{
+    "name": "App Name",
+    "description": "App description",
+    "preview": "filepathFromGitRepo/theme.png",
+    "readme": "README.md",
+    "branch": "beta-release",
+    "authors": [
+        { "name": "theRealPadster", "url": "https://github.com/theRealPadster" },
+        { "name": "CharlieS1103", "url": "https://github.com/CharlieS1103" }
+    ],
+    "tags": ["game", "beta"]
+}
+```
+
 ### Further manifest notes
 * If you have multiple extensions in the same repo (such as using subfolders), you can make your `manifest.json` an array, and include them all.
 * Most fields also support http/https URLs (`preview`, `main`, `readme`, `usercss`, `schemes`)
