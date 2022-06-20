@@ -1,5 +1,3 @@
-## Install
-
 ### Auto Install (Windows)
 Open Powershell and paste the following:
 
