@@ -1,10 +1,11 @@
-### Auto Install (Windows)
+## Auto Install 
+### Windows
 Open Powershell and paste the following:
 
 ```powershell
 Invoke-WebRequest -UseBasicParsing "https://raw.githubusercontent.com/spicetify/spicetify-marketplace/main/resources/install.ps1" | Invoke-Expression
 ```
-### Auto Install (MacOS and Linux)
+### MacOS and Linux
 Open a terminal and paste the following:
 
 ```shell
