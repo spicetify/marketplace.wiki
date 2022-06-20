@@ -15,7 +15,7 @@ Once you have done all of the above, these templates will help us sort your requ
 - To suggest **features and enhancements** that you think would be _awesome_ to have in Marketplace head to the [✨ Feature Request](https://github.com/spicetify/spicetify-marketplace/issues/new?assignees=&labels=%E2%9C%A8+feature&template=feature_request.yml) template.
 - To report **malicious creations** that you think is **invasive, breaking, or making your client unusable** go to the [🦠 Malicious extension report](https://github.com/spicetify/spicetify-marketplace/issues/new?assignees=&labels=%F0%9F%A6%A0+malicious+extension&template=malicious_extension_report.yml) template.
 
-We will try our best to look into each & every one of them in our allowed timespan, so you needn't worry if you haven't heard from us in a while.
+We will try our best to look into each & every one of them, so you needn't worry if you haven't heard from us in a while.
 
 ## Pull requests
 Of course, we are not able to work on Marketplace full-time or have the most effective methods from time to time, so if you are confident and are able to claim the task, feel free to make your own Pull Request!  
