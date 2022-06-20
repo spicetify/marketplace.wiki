@@ -1,6 +1,6 @@
 # Spicetify Marketplace
 
-Browse and customize your Spotify client directly from within [Spicetify](https://github.com/spicetify/spicetify-cli)!  
+Customize your Spotify client directly from within [Spicetify](https://github.com/spicetify/spicetify-cli)!  
 
 Marketplace allows you to **browse, download, and install** extensions, themes and CSS snippets with ease. You can also browse custom apps, but will need to do some manual installing to get it working.
 
