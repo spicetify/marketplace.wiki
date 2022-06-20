@@ -1,4 +1,5 @@
-You will need to clone this repository in order to start developing Marketplace locally.
+You will need to clone this repository in order to start developing Marketplace locally.  
+Afterwards, these sections will provide you with some additional info for your `dev` environment.
 ## Build
 - This project uses [yarn](https://yarnpkg.com)
 - Run `yarn` to install dependencies before developing
