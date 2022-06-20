@@ -31,7 +31,7 @@ Though the app is, and will, become more advanced and complex, this serves as a 
 * If the active tab is "Snippets", `loadPage` calls `fetchCssSnippets()` and generates cards from the most recent `snippets.json` on GitHub.
 
 ## Disclaimer
-All creations are made by the community, they are **not** maintained nor validated by Spicetify. They might contain unwanted code. Be careful of what you install, review the code before use if possible. We hold no responsibility for these extensions or anything installed via this custom app. If you find any malicious extension, please [submit an issue](https://github.com/spicetify/spicetify-marketplace/issues/new?template=malicious-extension-report.md) so we would not list it on Marketplace.
+All creations are made by the community, they are **not** maintained nor validated by Spicetify. They might contain unwanted code. Be careful of what you install, review the code before use if possible. We hold no responsibility for these extensions or anything installed via this custom app. If you find any malicious extension, please [submit an issue](https://github.com/spicetify/spicetify-marketplace/issues/new?template=malicious-extension-report.md) so we would exclude it from Marketplace.
 
 ## Note
 This project is a work-in-progress and is not finished, polished, or guaranteed to work. Undesirable behaviors are expected.
