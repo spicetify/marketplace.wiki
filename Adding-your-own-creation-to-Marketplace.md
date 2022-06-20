@@ -1,3 +1,4 @@
+## Overview
 In order for your creation to be visible in Marketplace (with the exception of [Snippets](https://github.com/spicetify/spicetify-marketplace/wiki/Adding-your-own-creation-to-Marketplace#snippets)), you'll need to make a public GitHub repository that meets these requirements:
 * Contains its respective **GitHub topic tag** listed below:
 
