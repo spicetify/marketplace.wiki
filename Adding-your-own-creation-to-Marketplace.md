@@ -11,7 +11,7 @@ In order for your creation to be visible in Marketplace (with the exception of [
 * Have a valid **`manifest.json`** in the root folder (format outlined below)
 
 ## Manifests
-Here are the formats of a valid `manifest.json` that you can use for your creation.
+Here are the templates of a valid `manifest.json` that you can use for your creation.
 ### Extension
 * `name`: Your extension name
 * `description`: Description for your extension
