@@ -7,7 +7,7 @@ Before making an issue, it is important that you:
 - [ ] Have checked all available [issues](https://github.com/spicetify/spicetify-marketplace/issues) for duplicate, open and closed.
 - [ ] Have read the [Spicetify Documentations](https://spicetify.app/) for potential & general fixes.
 
-This helps organize the repository and makes it as efficient as possible for us to work your requests ❤️.
+This helps organize the repository and makes it as efficient as possible for us to work on your requests ❤️.
 
 ### Templates
 Once you have done all of the above, these templates will help us sort your request based on how important & emergent they are:
