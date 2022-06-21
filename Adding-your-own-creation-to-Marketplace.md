@@ -13,16 +13,19 @@ In order for your creation to be visible in Marketplace, you'll need to make a p
 ## Manifests
 Here are the templates of a valid `manifest.json` that you can use for your creation.
 ### Extension
-* `name`: Your extension name
-* `description`: Description for your extension
-* `preview`: A path to your preview image. Must be relative to your project root.
-* `main`: The filename for your extension's main js file. Must be relative to your project root.
-* `readme`: The filename for your extension's README file. Must be relative to your project root.
-* `branch`: Optional branch to specify. Will use default branch if none.
-* `authors`: Optional array of authors with names and urls. Will use repo owner if none.
-* `tags`: Optional array of tags to show along with the card.
 
-e.g.
+| **Key** | **Description** | **Optional** |
+|---|---|---|
+| `name` | Your extension name |
+| `description` | Description for your extension |
+| `preview`| A path to your preview image. Must be relative to your project root. |
+| `main` | The filename for your extension's main `.js` file. Must be relative to your project root. |
+| `readme` | The filename for your extension's README file. Must be relative to your project root. |
+| `branch` | Specific branch used for publication. Will use default branch if not present. |✅|
+| `authors` | Array of authors with names and URLs. Will use repo owner if not present. |✅|
+| `tags` | Array of tags to show along with the card. |✅|
+
+Example:
 ```json
 [
   {
@@ -48,17 +51,22 @@ e.g.
 ```
 
 ### Theme
-* `name`: Your theme name
-* `description`: Description for your theme
-* `preview`: A path to your preview image. Must be relative to your project root.
-* `usercss`: A path to your user.css file. Must be relative to your project root.
-* `schemes`: A path to your color.ini file. Must be relative to your project root.
-* `readme`: The filename for your extension's README file. Must be relative to your project root.
-* `branch`: Optional branch to specify. Will use default branch if none.
-* `authors`: Optional array of authors with names and urls. Will use repo owner if none.
-* `tags`: Optional array of tags to show along with the card.
+| **Key** | **Description** | **Optional** |
+|---|---|---|
+| `name` | Your theme name |
+| `description` | Description for your theme |
+| `preview`| A path to your preview image. Must be relative to your project root. |
+| `usercss` | A path to your user.css file. Must be relative to your project root. |
+| `schemes` | A path to your color.ini file. Must be relative to your project root. |
+| `include` | Array of extension URLs* that is needed to be included with the theme. | ✅ |
+| `readme` | The filename for your theme's README file. Must be relative to your project root. |
+| `branch` | Specific branch used for publication. Will use default branch if not present. |✅|
+| `authors` | Array of authors with names and URLs. Will use repo owner if not present. |✅|
+| `tags` | Array of tags to show along with the card. |✅|
 
-e.g.
+_*_:  GitHub RAW links will **not** work, use GitHub Pages URL if you must.
+
+Example:
 ```json
 {
     "name": "Theme Name",
@@ -67,6 +75,7 @@ e.g.
     "readme": "README.md",
     "usercss": "filepathFromGitRepo/user.css",
     "schemes": "filepathFromGitRepo/color.ini",
+    "include": ["https://your-github-username.github.io/your-repo/filepathFromGitRepo/extension.js"],
     "branch": "beta-release",
     "authors": [
         { "name": "theRealPadster", "url": "https://github.com/theRealPadster" },
@@ -77,15 +86,18 @@ e.g.
 ```
 
 ### Custom App
-* `name`: Your custom app name
-* `description`: Description for your custom app
-* `preview`: A path to your preview image. Must be relative to your project root.
-* `readme`: The filename for your extension's README file. Must be relative to your project root.
-* `branch`: Optional branch to specify. Will use default branch if none.
-* `authors`: Optional array of authors with names and urls. Will use repo owner if none.
-* `tags`: Optional array of tags to show along with the card.
 
-e.g.
+| **Key** | **Description** | **Optional** |
+|---|---|---|
+| `name` | Your custom app name |
+| `description` | Description for your custom app |
+| `preview`| A path to your preview image. Must be relative to your project root. |
+| `readme` | The filename for your custom app's README file. Must be relative to your project root. |
+| `branch` | Specific branch used for publication. Will use default branch if not present. |✅|
+| `authors` | Array of authors with names and URLs. Will use repo owner if not present. |✅|
+| `tags` | Array of tags to show along with the card. |✅|
+
+Example:
 ```json
 {
     "name": "App Name",
