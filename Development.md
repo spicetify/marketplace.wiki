@@ -14,7 +14,7 @@ Afterwards, these sections will provide you with some additional info for your `
 If you lose access to the marketplace page, and therefore cannot access the setting, follow these steps:
 - First ensure you have DevTools enabled by running ``spicetify enable-devtools apply``
 - Open up DevTools by right clicking anywhere on Spotify, and then click on `Inspect Element`.
-- Click the `Console` tab in the DevTools window, paste the following command inside the tab then execute:
+- Click the `Console` tab in the DevTools window, paste the following command inside then execute:
 ```js
 Marketplace.reset()
 ```
