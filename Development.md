@@ -5,14 +5,14 @@ Afterwards, these sections will provide you with some additional info for your `
 - Run `yarn` to install dependencies before developing
 - The app entry point is located in `/src/app.tsx`
 - The SCSS stylesheets are all imported in `app.tsx`
-- Build the app once with `yarn build`. This needs to be done before executing `watch`.
+- Build the app once with `yarn build`. This needs to be done before executing `yarn watch`.
 - For development, you can run `yarn watch` to live update the files as you save them. This works well when paired with `spicetify watch -a`, to live reload spotify as the files are saved.
 
 Refer to the [Spicetify Creator](https://github.com/spicetify/spicetify-creator) [docs](https://spicetify.app/docs/development/spicetify-creator) for more information
 
 ## Troubleshoot
 ### Manual reset
-If you lose access to the marketplace page, and therefore cannot access the setting, follow these steps:
+If you unable to access Marketplace or installations are breaking your client, follow these steps:
 - First ensure you have DevTools enabled by running ``spicetify enable-devtools apply``
 - Open up DevTools by right clicking anywhere on Spotify, and then click on `Inspect Element`.
 - Click the `Console` tab in the DevTools window, paste the following command inside then execute:
