@@ -127,7 +127,7 @@ CSS snippets are rather easy to implement. We fetch them from this repo, so you'
 | `title` | Your snippet name |
 | `description` | Description for your snippet |
 | `code` | Your CSS snippet code. Needs to be in a single line. Can use [this website](https://tools.knowledgewalls.com/online-multiline-to-single-line-converter) |
-| `preview`| Preview image of the snippet. Can use a URL or a relative link of this repository stored at `resources/assets` (recommended) |
+| `preview`| Preview image of the snippet. Must have 1:1 ratio. Can use a URL or a relative link of this repository stored at `resources/assets` (recommended) |
 
 ```json
 {
