@@ -120,7 +120,15 @@ Example:
 
 
 ## Snippets
-CSS snippets are rather easy to implement. We fetch them from this repo, so you'll need to submit a [pull request](https://github.com/spicetify/spicetify-marketplace/compare). As it needs to be a valid JSON, the CSS needs to be in one line. You can use [this website](https://tools.knowledgewalls.com/online-multiline-to-single-line-converter) to make the CSS snippet single line. Once you have your code segment ready, edit `snippets.ts` and add the following, then make your PR.
+CSS snippets are rather easy to implement. We fetch them from this repo, so you'll need to submit a [pull request](https://github.com/spicetify/spicetify-marketplace/compare). Once you have your code segment ready, edit `snippets.ts` and add the following, then make your PR.
+
+| **Key** | **Description** |
+|---|---|
+| `title` | Your snippet name |
+| `description` | Description for your snippet |
+| `code` | Your CSS snippet code. Needs to be in a single line. Can use [this website](https://tools.knowledgewalls.com/online-multiline-to-single-line-converter) |
+| `preview`| Preview image of the snippet. Can use a URL or a relative link of this repository stored at `resources/assets` (recommended) |
+
 ```json
 {
     "title": "Title",
