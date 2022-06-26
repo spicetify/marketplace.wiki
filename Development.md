@@ -13,7 +13,7 @@ Refer to the [Spicetify Creator](https://github.com/spicetify/spicetify-creator)
 ## Troubleshoot
 ### Manual reset
 If you unable to access Marketplace or installations are breaking your client, follow these steps:
-- First ensure you have DevTools enabled by running ``spicetify enable-devtools apply``
+- First ensure you have DevTools enabled by running ``spicetify enable-devtools``
 - Open up DevTools by right clicking anywhere on Spotify, and then click on `Inspect Element`.
 - Click the `Console` tab in the DevTools window, paste the following command inside then execute:
 ```js
