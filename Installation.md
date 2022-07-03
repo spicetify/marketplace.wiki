@@ -22,12 +22,12 @@ Extract the zip, and copy resulting folder into your [Spicetify](https://github.
 | **Windows**    | `%userprofile%/.spicetify/CustomApps/`                                               |
 
 
-At least one theme must be applied in order for Marketplace to install themes correctly, in case you haven't applied one you can use the `SpicetifyDefault` theme
+At least one theme must be applied in order for Marketplace to install themes correctly, in case you haven't applied one you can use the `Marketplace` placeholder theme.
+Start by making a `Marketplace` folder in the `Themes` directory inside Spicetify config folder then run the following commands:
 ```
 spicetify config inject_css 1
 spicetify config replace_colors 1
-spicetify config current_theme SpicetifyDefault
-spicetify config color_scheme SpicetifyDefault
+spicetify config current_theme Marketplace
 ```
 
 After putting the marketplace folder into the correct custom apps folder, run the following command to enable it:
