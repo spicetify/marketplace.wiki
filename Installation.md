@@ -19,7 +19,7 @@ Extract the zip, and copy resulting folder into your [Spicetify](https://github.
 |------------|------------------------------------------------------------------------------------------|
 | **Linux**      | `~/.config/spicetify/CustomApps/` or `$XDG_CONFIG_HOME/.config/spicetify/CustomApps/`|
 | **MacOS**      | `~/.config/spicetify/CustomApps/` or `$SPICETIFY_CONFIG/CustomApps/`                 |
-| **Windows**    | `%userprofile%/.spicetify/CustomApps/`                                               |
+| **Windows**    | `%appdata%/spicetify/CustomApps/`                                               |
 
 
 At least one theme must be applied in order for Marketplace to install themes correctly, in case you haven't applied one you can use the `Marketplace` placeholder theme. Start by making a `Marketplace` folder in the `Themes` directory inside Spicetify config folder, download [this color scheme file](https://github.com/spicetify/spicetify-marketplace/blob/main/resources/color.ini) then run the following commands:
