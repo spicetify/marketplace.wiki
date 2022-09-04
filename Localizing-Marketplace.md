@@ -134,26 +134,42 @@ A full example can be seen in [`en.json`](https://github.com/spicetify/spicetify
 }
 ```
 
-## Register your language
+## Registering your language
 After you have finished with your translation file, navigate to `packages/marketplace/src/app.tsx` to register your language so Marketplace can put it into use.
 
-Navigate to the language code section inside the file and place your language code inside it:
+Import your language file at the top of the file as follows:
 ```ts
-resources: {
- en,
- "en-US": enUS,
- fr,
- [your-language-code-here]
-},
+import [your-language-code] from "./resources/locales/[your-language-code].json";
+```
+and continue to navigate to the language code section inside the file and place your language code inside it:
+```ts
+i18n
+  .use(initReactI18next) // passes i18n down to react-i18next
+  .use(LanguageDetector)
+  .init({
+    // the translations
+    resources: {
+      en,
+      "en-US": enUS,
+      fr,
+      [your-language-code],
+    },
 ```
 eg.
 ```ts
-resources: {
- en,
- "en-US": enUS,
- fr,
- de
-},
+import de from "./resources/locales/de.json";
+
+i18n
+  .use(initReactI18next) // passes i18n down to react-i18next
+  .use(LanguageDetector)
+  .init({
+    // the translations
+    resources: {
+      en,
+      "en-US": enUS,
+      fr,
+      de,
+    },
 ```
 Afterwards, save the file and your translations are ready to be published! You can now commit your changes to your fork and open a Pull Request so that others can start using your work.
 
