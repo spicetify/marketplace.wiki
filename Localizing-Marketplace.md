@@ -2,7 +2,7 @@ If you are interested in making Marketplace more accessible and closer to you an
 
 Below are the guides and requirements when submitting your translation:
 
-## Requirements:
+## Requirements
 To ensure we can validate the quality of the translation, we ask that you meet these criteria before submitting your contribution:
 - You **must** be fluent in English. (Used for the source strings needed to be translated)
 - You **must** be fluent in your language of choice. (It is recommended that you are a native speaker of the language of choice, or that you have reached at least an intermediate level of mastery)
@@ -35,7 +35,7 @@ If you wish to add support for a new language, you need to set up an environment
 
 1. Start by forking this repository and cloning your fork locally. Afterwards you can locate the `locale` folder inside your clone in `/packages/marketplace/src/resources/locales`.
 2. Create a file inside the folder titled `[language-code].json`, replacing `[language-code]` with your language code of choice.
-3. Copy the content of [`en.json`]([`en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/packages/marketplace/src/resources/locales/en.json) and place it inside the file.
+3. Copy the content of [`en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/packages/marketplace/src/resources/locales/en.json) and place it inside the file.
 4. Translate the strings to your language of choice. Refer to the section below for some notes.
 
 ## Format
