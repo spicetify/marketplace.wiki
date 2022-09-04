@@ -156,6 +156,7 @@ resources: {
 },
 ```
 Afterwards, save the file and your translations are ready to be published! You can now commit your changes to your fork and open a Pull Request so that others can start using your work.
+
 If you wish to see how your translations are put into use, refer to the sections below.
 
 ## Testing your translation
