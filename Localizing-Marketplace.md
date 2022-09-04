@@ -155,6 +155,9 @@ i18n
       [your-language-code],
     },
 ```
+
+If your language file has a region indicator, you must import it **without** the hyphen and assign the correct language code later on.
+
 eg.
 ```ts
 import frCA from "./resources/locales/fr-CA.json";
