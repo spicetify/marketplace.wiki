@@ -164,7 +164,9 @@ Refer to [Development](https://github.com/spicetify/spicetify-marketplace/wiki/D
 
 After you have finished building and applying the new instance of Marketplace, simply change your Spotify client's language and see the new changes.
 
-If you can't see Marketplace using your translation, make sure you have registered your language in the aforementioned section, double-check if you are using the correct language code (recommend using a general code, eg. `fr`, `de`). If that still doesn't work, ask your questions in our Discord server (linked in the footer) and we'll answer all your queries.
+If you can't see Marketplace using your translation, make sure you have registered your language in the aforementioned section, double-check if you are using the correct language code (recommend using a general code, eg. `fr`, `de`). 
+
+If that still doesn't work, ask your questions in our Discord server (linked in the footer) and we'll answer all your queries.
 
 ## Contributors
 Below are the list of Proofreaders and Translators of the supported language whom have dedicated their work to localizing Marketplace:
