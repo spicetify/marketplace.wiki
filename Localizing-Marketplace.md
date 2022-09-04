@@ -157,7 +157,7 @@ i18n
 ```
 eg.
 ```ts
-import de from "./resources/locales/de.json";
+import frCA from "./resources/locales/fr-CA.json";
 
 i18n
   .use(initReactI18next) // passes i18n down to react-i18next
@@ -168,7 +168,7 @@ i18n
       en,
       "en-US": enUS,
       fr,
-      de,
+      "fr-CA": frCA,
     },
 ```
 Afterwards, save the file and your translations are ready to be published! You can now commit your changes to your fork and open a Pull Request so that others can start using your work.
