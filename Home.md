@@ -30,6 +30,27 @@ Though the app is, and will, become more advanced and complex, this serves as a 
 * If the active tab is "Installed", `loadPage` calls `getLocalStorageDataFromKey(LOCALSTORAGE_KEYS.installedSnippets)` to get the extensions from the localstorage and generate the cards from there.
 * If the active tab is "Snippets", `loadPage` calls `fetchCssSnippets()` and generates cards from the most recent `snippets.json` on GitHub.
 
+## Backup Marketplace
+
+### Exporting Marketplace
+This stores data such as installed themes, extensions, and snippets(custom snippets are included.)
+
+```
+- Go into the Marketplace settings menu
+- Scroll down to Backup/Restore and click it
+- Click Export Marketplace
+- Your data is now copied to your computer, create a text file on your computer and paste in the information
+```
+### Importing Marketplace
+This will overwrite any other marketplace settings that share the same local storage keys
+
+```
+- Go into the Marketplace settings menu
+- Scroll down to Backup/Restore and click it
+- Paste your data into the provided text area
+- Click Import Marketplace
+```
+
 ## Disclaimer
 All creations are made by the community, they are **not** maintained nor validated by Spicetify. They might contain unwanted code. Be careful of what you install, review the code before use if possible. We hold no responsibility for these extensions or anything installed via this custom app. If you find any malicious extension, please [submit an issue](https://github.com/spicetify/spicetify-marketplace/issues/new?template=malicious-extension-report.md) so we would exclude it from Marketplace.
 
