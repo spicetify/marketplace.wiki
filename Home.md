@@ -47,8 +47,16 @@ This will overwrite any other marketplace settings that share the same local sto
 ```
 - Go into the Marketplace settings menu
 - Scroll down to Backup/Restore and click it
+```
+**THEN**
+```
 - Paste your data into the provided text area
 - Click Import Marketplace
+```
+**OR**
+```
+- Click Import From File
+- Select txt file with your marketplace information stored
 ```
 
 ## Disclaimer
