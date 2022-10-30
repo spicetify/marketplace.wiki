@@ -30,7 +30,7 @@ Though the app is, and will, become more advanced and complex, this serves as a 
 * If the active tab is "Installed", `loadPage` calls `getLocalStorageDataFromKey(LOCALSTORAGE_KEYS.installedSnippets)` to get the extensions from the localstorage and generate the cards from there.
 * If the active tab is "Snippets", `loadPage` calls `fetchCssSnippets()` and generates cards from the most recent `snippets.json` on GitHub.
 
-## Backup Marketplace
+## Back up Marketplace
 
 ### Exporting Marketplace
 This stores data such as installed themes, extensions, and snippets(custom snippets are included.)
