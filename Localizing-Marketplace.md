@@ -195,8 +195,8 @@ Below are the list of Proofreaders and Translators of the supported language who
   - Proofreader/Translator: [@CharlieS1103](https://github.com/CharlieS1103)
 - French/Français:
   - Translator: [@xerta555](https://github.com/xerta555)
-- Spanish:
-  - Translator: [Dan-megabyte](https://github.com/Dan-megabyte)
+- Spanish/Español:
+  - Translator: [@Dan-megabyte](https://github.com/Dan-megabyte)
 - Traditional Chinese/中文:
   - Translator: [@pan93412](https://github.com/pan93412)
 
