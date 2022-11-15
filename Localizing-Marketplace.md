@@ -197,7 +197,9 @@ Below are the list of Proofreaders and Translators of the supported language who
   - Translator: [@xerta555](https://github.com/xerta555)
 - Spanish/Español:
   - Translator: [@Dan-megabyte](https://github.com/Dan-megabyte)
-- Traditional Chinese/中文:
+- Traditional Chinese/繁体中文:
   - Translator: [@pan93412](https://github.com/pan93412)
+- Simplified Chinese/简体中文:
+  - Translator: [@inmk114514](https://github.com/inmk114514)
 
 Wish to become a Proofreader, or if you wish to be credited for your work? Simply mention the repository maintainers ([@CharlieS1103](https://github.com/CharlieS1103), [@theRealPadster](https://github.com/theRealPadster), and [@kyrie25](https://github.com/kyrie25)) and we will have you listed as soon as possible.
