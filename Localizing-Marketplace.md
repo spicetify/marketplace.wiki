@@ -8,6 +8,8 @@ To ensure we can validate the quality of the translation, we ask that you meet t
 - You **must** be fluent in your language of choice. (It is recommended that you are a native speaker of the language of choice, or that you have reached at least an intermediate level of mastery)
   - We will **not** be accepting raw translation from translating services (eg. Google, Yandex)
 - You *should* be somewhat familiar with Yarn and/or TypeScript, JSON. (*optional* & *recommended*, if you want to test how your strings would look like put into use inside Marketplace.)
+  - If you're not particularly technical, you can feel free to simply make a [new issue](https://github.com/spicetify/spicetify-marketplace/issues/new?labels=🌎+i18n&template=new_translation.yml) with an updated translations JSON based on [`src/resources/locales/en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/src/resources/locales/en.json). 
+
 
 After you have ensured that you met the required criteria, follow these guides below to get started:
 
