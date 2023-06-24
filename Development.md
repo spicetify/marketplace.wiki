@@ -20,3 +20,8 @@ If you unable to access Marketplace or installations are breaking your client, f
 Marketplace.reset()
 ```
 This will reset Marketplace back to its fresh install state and you can start developing again.
+If you would like to only reset extensions, themes, or snippets, you can instead run 
+```js
+Marketplace.reset("parameter")
+```
+With the parameter being either "extensions", "snippets", or "theme"
