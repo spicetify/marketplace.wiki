@@ -10,7 +10,6 @@ To ensure we can validate the quality of the translation, we ask that you meet t
 - You *should* be somewhat familiar with Yarn and/or TypeScript, JSON. (*optional* & *recommended*, if you want to test how your strings would look like put into use inside Marketplace.)
   - If you're not particularly technical, you can feel free to simply make a [new issue](https://github.com/spicetify/spicetify-marketplace/issues/new?labels=🌎+i18n&template=new_translation.yml) with an updated translations JSON based on [`src/resources/locales/en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/src/resources/locales/en.json). 
 
-
 After you have ensured that you met the required criteria, follow these guides below to get started:
 
 ## Getting started
@@ -137,44 +136,34 @@ A full example can be seen in [`en.json`](https://github.com/spicetify/spicetify
 ```
 
 ## Registering your language
-After you have finished with your translation file, navigate to `packages/marketplace/src/app.tsx` to register your language so Marketplace can put it into use.
+After you have finished with your translation file, navigate to `src/resources/locales/index.ts` to register your language so Marketplace can put it into use.
 
 Import your language file at the top of the file as follows:
 ```ts
-import [your-language-code] from "./resources/locales/[your-language-code].json";
+import [your-language-code] from "./[your-language-code].json";
 ```
 and continue to navigate to the language code section inside the file and place your language code inside it:
 ```ts
-i18n
-  .use(initReactI18next) // passes i18n down to react-i18next
-  .use(LanguageDetector)
-  .init({
-    // the translations
-    resources: {
-      en,
-      "en-US": enUS,
-      fr,
-      [your-language-code],
-    },
+export default {
+    en,
+    "en-US": enUS,
+    fr,
+    [your-language-code],
+};
 ```
 
 If your language file has a region indicator, you must import it **without** the hyphen and assign the correct language code later on.
 
 eg.
 ```ts
-import frCA from "./resources/locales/fr-CA.json";
+import frCA from "./fr-CA.json";
 
-i18n
-  .use(initReactI18next) // passes i18n down to react-i18next
-  .use(LanguageDetector)
-  .init({
-    // the translations
-    resources: {
-      en,
-      "en-US": enUS,
-      fr,
-      "fr-CA": frCA,
-    },
+export default {
+    en,
+    "en-US": enUS,
+    fr,
+    "fr-CA": frCA,
+};
 ```
 Afterwards, save the file and your translations are ready to be published! You can now commit your changes to your fork and open a Pull Request so that others can start using your work.
 
@@ -203,5 +192,7 @@ Below are the list of Proofreaders and Translators of the supported language who
   - Translator: [@pan93412](https://github.com/pan93412)
 - Simplified Chinese/简体中文:
   - Translator: [@inmk114514](https://github.com/inmk114514)
+- Russian/Русский:
+  - Proofreader/Translator: [@SunsetTechuila](https://github.com/SunsetTechuila)
 
-Wish to become a Proofreader, or if you wish to be credited for your work? Simply mention the repository maintainers ([@CharlieS1103](https://github.com/CharlieS1103), [@theRealPadster](https://github.com/theRealPadster), and [@kyrie25](https://github.com/kyrie25)) and we will have you listed as soon as possible.
+Wish to become a Proofreader, or if you wish to be credited for your work? Simply mention the repository maintainers [@CharlieS1103](https://github.com/CharlieS1103), [@theRealPadster](https://github.com/theRealPadster) and we will have you listed as soon as possible.
