@@ -23,20 +23,20 @@ If you cannot find the language that you need, it means that Spotify does not su
 
 2. If you are unfamiliar with language codes and/or you do not know what is the language code of your chosen language, refer to [this](http://www.lingoes.net/en/translator/langcode.htm) table and find the corresponding language code for your chosen language.
 
-3. After you have figured out the language code that you need, refer to the [`locales`](https://github.com/spicetify/spicetify-marketplace/tree/main/packages/marketplace/src/resources/locales) folder in this repository to see if your language has had support.
+3. After you have figured out the language code that you need, refer to the [`locales`](https://github.com/spicetify/spicetify-marketplace/tree/main/src/resources/locales) folder in this repository to see if your language has had support.
 
 Translation files' title should follow `[your-language-code].json` (eg. `en.json`)
 - If your chosen language *is* present and you wish to improve it, simply edit the translation file, its strings, and make a Pull Request.
 - If your chosen language is *not* present and you wish to add support for it, refer to the sections below:
 
-**Note**: [`en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/packages/marketplace/src/resources/locales/en.json) is the source file and *should* be used as the reference for your translation.
+**Note**: [`en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/src/resources/locales/en.json) is the source file and *should* be used as the reference for your translation.
 
 ## Setting up
 If you wish to add support for a new language, you need to set up an environment.
 
-1. Start by forking this repository and cloning your fork locally. Afterwards you can locate the `locale` folder inside your clone in `/packages/marketplace/src/resources/locales`.
+1. Start by forking this repository and cloning your fork locally. Afterwards you can locate the `locale` folder inside your clone in `src/resources/locales`.
 2. Create a file inside the folder titled `[language-code].json`, replacing `[language-code]` with your language code of choice.
-3. Copy the content of [`en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/packages/marketplace/src/resources/locales/en.json) and place it inside the file.
+3. Copy the content of [`en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/src/resources/locales/en.json) and place it inside the file.
 4. Translate the strings to your language of choice. Refer to the section below for some notes.
 
 ## Format
@@ -56,7 +56,7 @@ A translation file, in addition to a following the proper format of a JSON file,
 | `"key"`      | The identifier for a string inside each section used in different part of the corresponding section |
 | `"translation"`    | The translation string used for each section. Can be either a translation or an expression in case of reusing a string `$t([section].[key])`. |
 
-A full example can be seen in [`en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/packages/marketplace/src/resources/locales/en.json) shown below, with some additional notes:
+A full example can be seen in [`en.json`](https://github.com/spicetify/spicetify-marketplace/blob/main/src/resources/locales/en.json) shown below, with some additional notes:
 ```js
 {
   "translation": {
