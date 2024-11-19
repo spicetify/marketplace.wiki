@@ -7,6 +7,7 @@ In order for your creation to be visible in Marketplace, you'll need to make a p
 | **Extension**| `spicetify-extensions`|
 | **Theme**| `spicetify-themes`|
 | **Custom Apps**| `spicetify-apps`|
+| **Snippets**| `spicetify-snippets`|
 
 * Have a valid **`manifest.json`** in the root folder (format outlined below)
 
@@ -113,27 +114,39 @@ Example:
 }
 ```
 
+
+### Snippets
+CSS snippets are now user-uploadable in the same way as themes and extensions. You'll need to make a public GitHub repository that meets these requirements:
+
+* Contains the **GitHub topic tag** `spicetify-snippets`
+* Have a valid **`manifest.json`** in the root folder (format outlined below)
+
+### Snippet
+
+| **Key** | **Description** | **Optional** |
+|---|---|---|
+| `title` | Your snippet name |
+| `description` | Description for your snippet |
+| `code` | The CSS snippet code. Needs to be in a single line. Can use [this website](https://tools.knowledgewalls.com/online-multiline-to-single-line-converter) |
+| `preview`| Preview image of the snippet, try your best to keep them similar to pre-existing ones|
+| `branch` | Specific branch used for publication. Will use default branch if not present. |✅|
+| `authors` | Array of authors with names and URLs. Will use repo owner if not present. |✅|
+
+Example:
+```json
+{
+    "title": "Title",
+    "description": "Description",
+    "code": "The single line css you have",
+    "preview": "filepathFromGitRepo/preview.png",
+    "branch": "beta-release",
+    "authors": [
+        { "name": "theRealPadster", "url": "https://github.com/theRealPadster" },
+        { "name": "CharlieS1103", "url": "https://github.com/CharlieS1103" }
+    ],
+}
+```
 ### Further manifest notes
 * If you have multiple extensions in the same repo (such as using subfolders), you can make your `manifest.json` an array, and include them all.
 * Most fields also support http/https URLs (`preview`, `main`, `readme`, `usercss`, `schemes`)
 * If all your extensions/themes are in the root folder, you don't need to include an absolute file path.
-
-
-## Snippets
-CSS snippets are rather easy to implement. We fetch them from this repo, so you'll need to submit a [pull request](https://github.com/spicetify/spicetify-marketplace/compare). Once you have your code segment ready, edit `snippets.ts` and add the following, then make your PR.
-
-| **Key** | **Description** |
-|---|---|
-| `title` | Your snippet name |
-| `description` | Description for your snippet |
-| `code` | Your CSS snippet code. Needs to be in a single line. Can use [this website](https://tools.knowledgewalls.com/online-multiline-to-single-line-converter) |
-| `preview`| Preview image of the snippet. Must be a transparent PNG with a 1:1 ratio. Can use a URL or a relative link of this repository stored at `resources/assets` (recommended) |
-
-```json
-{
-    "title": "Title",
-    "description": "description",
-    "code": "The single line css you have",
-    "preview": "Preview image of the snippet"
-}
-```
