@@ -122,6 +122,11 @@ Example:
 ## Snippets
 CSS snippets are rather easy to implement. We fetch them from this repo, so you'll need to submit a [pull request](https://github.com/spicetify/spicetify-marketplace/compare). Once you have your code segment ready, edit `snippets.ts` and add the following, then make your PR.
 
+> [!NOTE]
+> Snippets should be __theme/extension-agnostic__. They should not rely on themes/extensions to work as intended and should only modify the base client. 
+> 
+> If your snippet does such things, __request the theme/extension developers themselves__ instead of making a pull request here.
+
 | **Key** | **Description** |
 |---|---|
 | `title` | Your snippet name |
